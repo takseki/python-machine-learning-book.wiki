@@ -43,9 +43,17 @@ code/ch02/ch02.ipynb を開く。ボタンで実行できるらしい。
 .ipynbを.py に変換する
  $ jupyter nbconvert --to python code/ch02/ch02.ipynb
 
-IPython前提になっている？ところをコメントアウト、以下の2行。
- get_ipython().magic(u'load_ext watermark') 
- get_ipython().magic(u'matplotlib inline')
+このまま python ch02.py として実行すると、エラーになる。
+
+IPython前提になっている？ところをコメントアウトした。
+-get_ipython().magic(u'load_ext watermark')
+-get_ipython().magic(u"watermark -a 'Sebastian Raschka' -u -d -p numpy,pandas,matplotlib")
++#get_ipython().magic(u'load_ext watermark')
++#get_ipython().magic(u"watermark -a 'Sebastian Raschka' -u -d -p numpy,pandas,matplotlib")
+
+-get_ipython().magic(u'matplotlib inline')
++#get_ipython().magic(u'matplotlib inline')
+
 
 さらに、matplotlib でエラーになるので、以下をインストールする。
  $ sudo apt install python-tk  (3系の場合、python3-tk)
