@@ -43,7 +43,7 @@ code/ch02/ch02.ipynb を開く。ボタンで実行できるらしい。
 .ipynbを.py に変換する
  $ jupyter nbconvert --to python code/ch02/ch02.ipynb
 
-IPython前提になっている？ところをコメントアウト
+IPython前提になっている？ところをコメントアウト、以下の2行。
  get_ipython().magic(u'load_ext watermark') 
  get_ipython().magic(u'matplotlib inline')
 
