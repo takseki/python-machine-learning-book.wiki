@@ -1,3 +1,6 @@
+サンプルコード動かしたときのメモ。
+__NOTOC__
+
 == 環境構築 ==
 === Ubuntu ===
 Windows10 に VirtualBox入れて、Ubunts16.04 LTS をゲストOSとした。
