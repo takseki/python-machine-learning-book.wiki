@@ -56,7 +56,7 @@ github から clone する。
  $ jupyter notebook
 で起動する。ブラウザで操作する。
 code/ch02/ch02.ipynb を開く。ボタンで実行できるらしい。
-⇒ やっぱりJupyter Notebookよく分からないし気持ち悪い。やめたい。
+慣れたら使えるのかもしれないけど、現時点でよく分からないので、普通に素の環境で実行することを考える。
 
 .ipynbを.py に変換する
  $ jupyter nbconvert --to python code/ch02/ch02.ipynb
@@ -64,6 +64,7 @@ ch02.py が生成される。ipython 起動して、
  %run ch02.py
 とするとエラー。
  ImportError: IPython.kernel.zmq requires python-zmq >= 2.1.11
+調べてみると、なんか対処がめんどくさそうなエラー。
 
 pythonコマンドで実行させてみる。IPython前提になっているところをコメントアウトした。
  -get_ipython().magic(u'load_ext watermark')
