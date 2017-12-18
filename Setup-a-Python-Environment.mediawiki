@@ -40,6 +40,10 @@ pip をインストール。
  $ sudo apt install python3-pip
 としてpip3でpipと同じようにパッケージをインストールしておく。
 
+あと、以下を入れておく。
+ $ sudo apt install python-tk  (3系の場合、python3-tk)
+ $ sudo apt install ipython  (3系の場合、ipython3)
+
 
 == サンプルコード動かす ==
 github から clone する。
@@ -56,21 +60,18 @@ code/ch02/ch02.ipynb を開く。ボタンで実行できるらしい。
 
 .ipynbを.py に変換する
  $ jupyter nbconvert --to python code/ch02/ch02.ipynb
+ch02.py が生成される。ipython 起動して、
+ %run ch02.py
+とするとグラフが1個でるが、そのあと進まない。
 
-このまま python ch02.py として実行すると、エラーになる。
-
-IPython前提になっている？ところをコメントアウトした。
+pythonコマンドで実行させてみる。IPython前提になっているところをコメントアウトした。
  -get_ipython().magic(u'load_ext watermark')
  -get_ipython().magic(u"watermark -a 'Sebastian Raschka' -u -d -p numpy,pandas,matplotlib")
  +#get_ipython().magic(u'load_ext watermark')
  +#get_ipython().magic(u"watermark -a 'Sebastian Raschka' -u -d -p numpy,pandas,matplotlib")
-
  -get_ipython().magic(u'matplotlib inline')
  +#get_ipython().magic(u'matplotlib inline')
 
-さらに、matplotlib でエラーになるので、以下をインストールする。
- $ sudo apt install python-tk  (3系の場合、python3-tk)
 
 これで実行すると、学習結果のグラフが順に表示された。
  $ python ch02.py 
-
