@@ -62,7 +62,8 @@ code/ch02/ch02.ipynb を開く。ボタンで実行できるらしい。
  $ jupyter nbconvert --to python code/ch02/ch02.ipynb
 ch02.py が生成される。ipython 起動して、
  %run ch02.py
-とするとグラフが1個でるが、そのあと進まない。
+とするとエラー。
+ ImportError: IPython.kernel.zmq requires python-zmq >= 2.1.11
 
 pythonコマンドで実行させてみる。IPython前提になっているところをコメントアウトした。
  -get_ipython().magic(u'load_ext watermark')
