@@ -13,6 +13,9 @@ Windows10 に VirtualBox入れて、Ubunts16.04 LTS をゲストOSとした。
 そのままだと重いので、Guest Additions をインストール。（VirtualBoxのメニューから選ぶだけ）
 
 '''(重大)VirtualBoxでUbuntu開いた状態でWindowsがスリープするとWindows自体が復帰しない問題がある。'''
+⇒ VMWareに変更した。
+
+Linux Subsystem for Windows はどうなんだろう？
 
 === Pythonライブラリ ===
 Pythonは2系と3系の両方入っていた。
