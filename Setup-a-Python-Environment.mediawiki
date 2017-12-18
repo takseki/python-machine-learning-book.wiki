@@ -44,20 +44,25 @@ pip をインストール。
  $ sudo apt install python-tk  (3系の場合、python3-tk)
  $ sudo apt install ipython  (3系の場合、ipython3)
 
+実行環境として、Jupyter Notebook（後述）を使う場合
+ $ sudo pip install jupyter notebook
+
 
 == サンプルコード動かす ==
 github から clone する。
  $ git clone git@github.com:rasbt/python-machine-learning-book.git
 
-サンプルコードが Jupyter Notebook で書かれているので、そのままだと実行できない。
-仕方ないから、Jupyter Notebook入れてみる。
- $ sudo pip install jupyter notebook
-
+=== Jupyter Notebook ===
  $ jupyter notebook
 で起動する。ブラウザで操作する。
 code/ch02/ch02.ipynb を開く。ボタンで実行できるらしい。
-慣れたら使えるのかもしれないけど、現時点でよく分からないので、普通に素の環境で実行することを考える。
+慣れたら使えるのかもしれないけど、現時点で使い方がよく分からない。
 
+=== Python script として実行 ===
+.py が code/optional-py-scripts に入っているのでそれを使う。
+ $ python ch02.py
+
+<!--
 .ipynbを.py に変換する
  $ jupyter nbconvert --to python code/ch02/ch02.ipynb
 ch02.py が生成される。ipython 起動して、
@@ -77,3 +82,4 @@ pythonコマンドで実行させてみる。IPython前提になっていると�
 
 これで実行すると、学習結果のグラフが順に表示された。
  $ python ch02.py 
+-->
