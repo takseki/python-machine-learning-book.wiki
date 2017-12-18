@@ -61,6 +61,7 @@ code/ch02/ch02.ipynb を開く。ボタンで実行できるらしい。
 === Python script として実行 ===
 .py が code/optional-py-scripts に入っているのでそれを使う。
  $ python ch02.py
+グラフが順に表示された。
 
 <!--
 .ipynbを.py に変換する
@@ -82,4 +83,5 @@ pythonコマンドで実行させてみる。IPython前提になっていると�
 
 これで実行すると、学習結果のグラフが順に表示された。
  $ python ch02.py 
+グラフが順に表示されるはず。
 -->
