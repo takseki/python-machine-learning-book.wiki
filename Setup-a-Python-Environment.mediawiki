@@ -55,8 +55,7 @@ github から clone する。
 === Jupyter Notebook ===
  $ jupyter notebook
 で起動する。ブラウザで操作する。
-code/ch02/ch02.ipynb を開く。ボタンで実行できるらしい。
-慣れたら使えるのかもしれないけど、現時点で使い方がよく分からない。
+code/ch02/ch02.ipynb を開く。cell > run allボタンで実行できる。
 
 === Python script として実行 ===
 .py が code/optional-py-scripts に入っているのでそれを使う。
