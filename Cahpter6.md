@@ -46,4 +46,5 @@ True, False は予測の正否
 > テストデータセットに対する推定確率 {p(x_n=0)} と 正解 {t_n} だけで出している。
 
 > 累積確率のグラフで識別閾値を動かしながらプロットするイメージ  
-> https://qiita.com/kenmatsu4/items/550b38f4fa31e9af6f4f
+> https://qiita.com/kenmatsu4/items/550b38f4fa31e9af6f4f  
+> http://www.randpy.tokyo/entry/roc_auc
