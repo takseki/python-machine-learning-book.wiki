@@ -30,6 +30,7 @@ confusion_matrix 関数で作成できる。
 * F1スコア : 適合率と再現率の調和平均
 
 > 適合率と再現率はトレードオフの関係にある。  
+> http://ibisforest.org/index.php?F%E5%80%A4   
 > http://zellij.hatenablog.com/entry/20120214/p1
 
 ## 6.5.3 ROC曲線
