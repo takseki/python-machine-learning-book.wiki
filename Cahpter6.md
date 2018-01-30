@@ -18,15 +18,18 @@ k回の評価点の平均が最終スコア。
 
 ## 6.5.1 混同行列
 confusion_matrix 関数で作成できる。
-* True Positive
-* False Positive
-* True Negative
-* False Negative
+* True Positive：真陽性
+* False Positive：偽陽性
+* True Negative：真陰性
+* False Negative：偽陰性
+
+Positive, Negative は予測結果
+True, False は予測の正否
 
 ## 6.5.2
 指標が色々ある。
-* 適合率 TP / (TP + FP)
-* 再現率 TP / (TP + FN)
+* 適合率 TP / (TP + FP), 陽性判定したうち、本当に陽性だった割合（偽陽性があると下がる）
+* 再現率 TP / (TP + FN), 陽性であるもののうち、陽性と予測した割合（偽陰性があると下がる）
 * F1スコア : 適合率と再現率の調和平均
 
 > 適合率と再現率はトレードオフの関係にある。  
