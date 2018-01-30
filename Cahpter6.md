@@ -16,6 +16,13 @@ k回の評価点の平均が最終スコア。
 内側ループでパラメータ調整、外側ループで評価。
 複数の学習アルゴリズムを比較したいとき、それぞれの学習器を cross_val_score 関数に突っ込んで結果の良いものを選ぶ。
 
+## 6.5.1 混同行列
+confusion_matrix 関数で作成できる。
+* True Positive
+* False Positive
+* True Negative
+* False Negative
+
 ## 6.5.3 ROC曲線
 * ROC曲線がどうやって計算されているのか分からない
 
