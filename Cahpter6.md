@@ -23,6 +23,12 @@ confusion_matrix 関数で作成できる。
 * True Negative
 * False Negative
 
+## 6.5.2
+指標が色々ある。
+* 適合率
+* 再現率
+* F1スコア
+
 ## 6.5.3 ROC曲線
 * ROC曲線がどうやって計算されているのか分からない
 
