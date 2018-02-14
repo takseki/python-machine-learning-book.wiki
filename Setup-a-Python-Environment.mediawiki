@@ -9,7 +9,7 @@ __NOTOC__
 
 == 環境構築 ==
 === Ubuntu ===
-Windows10 に VirtualBox入れて、Ubunts16.04 LTS をゲストOSとした。
+Windows10 に VirtualBox入れて、Ubuntu16.04 LTS をゲストOSとした。
 そのままだと重いので、Guest Additions をインストール。（VirtualBoxのメニューから選ぶだけ）
 
 '''(重大)VirtualBoxでUbuntu開いた状態でWindowsがスリープするとWindows自体が復帰しない問題があった。'''
